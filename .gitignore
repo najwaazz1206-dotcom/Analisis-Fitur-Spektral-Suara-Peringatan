@@ -1,1 +1,7 @@
 ESC-50-master/
+__pycache__/
+.venv/
+__pycache__/
+.venv/
+data_cache/data_cache/
+data_cache/
