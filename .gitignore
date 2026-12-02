@@ -1,1 +1,4 @@
-ESC-50-master/audio/
+ESC-50-master/
+__pycache__/
+.venv/
+data_cache/
